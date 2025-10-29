@@ -1,7 +1,7 @@
 # Pronunciation Mirror (Telaffuz Aynası)
 
 ![Pronunciation Mirror](https://img.shields.io/badge/Status-Production%20Ready-green)
-![Python](https://img.shields.io/badge/Python-3.10+-blue)
+![Python](https://img.shields.io/badge/Python-3.10--3.12-blue)
 ![Flask](https://img.shields.io/badge/Flask-2.3.3-lightgrey)
 ![React](https://img.shields.io/badge/React-18-blue)
 ![Offline](https://img.shields.io/badge/Offline-100%25-success)
@@ -47,7 +47,7 @@ Specific feedback for common pronunciation challenges:
 ## Technology Stack
 
 ### Backend
-- **Python 3.10+** - Core language
+- **Python 3.10-3.12** - Core language (3.13 not yet supported)
 - **Flask 2.3.3** - Web framework
 - **Vosk 0.3.45** - Offline speech recognition
 - **JiWER 3.0.3** - Word Error Rate calculation
@@ -90,7 +90,7 @@ pronunciation-mirror/
 ## Installation
 
 ### Prerequisites
-- Python 3.10 or higher
+- **Python 3.10, 3.11, or 3.12** (Python 3.13 not yet supported due to package compatibility)
 - pip (Python package manager)
 - Modern web browser (Chrome, Firefox, Edge)
 - Microphone

@@ -1,20 +1,22 @@
 # Pronunciation Mirror - Python Dependencies
+# Compatible with Python 3.10, 3.11, 3.12
+# Note: Python 3.13 is not yet fully supported by all dependencies
 
 # Flask web framework
-Flask==2.3.3
-flask-cors==4.0.0
-Werkzeug==2.3.7
+Flask>=2.3.3,<4.0.0
+flask-cors>=4.0.0,<5.0.0
+Werkzeug>=2.3.7,<4.0.0
 
 # Speech recognition with Vosk
-vosk==0.3.44
+vosk>=0.3.44,<0.4.0
 
 # Audio processing
-soundfile==0.12.1
-sounddevice==0.4.6
-numpy==1.24.3
+soundfile>=0.12.1
+sounddevice>=0.4.6
+numpy>=1.24.3,<2.0.0
 
 # Word Error Rate calculation
-jiwer==3.0.3
+jiwer>=3.0.3,<4.0.0
 
 # Utilities
-python-dateutil==2.8.2
+python-dateutil>=2.8.2
