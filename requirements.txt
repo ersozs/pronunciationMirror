@@ -1,0 +1,20 @@
+# Pronunciation Mirror - Python Dependencies
+
+# Flask web framework
+Flask==2.3.3
+flask-cors==4.0.0
+Werkzeug==2.3.7
+
+# Speech recognition with Vosk
+vosk==0.3.45
+
+# Audio processing
+soundfile==0.12.1
+sounddevice==0.4.6
+numpy==1.24.3
+
+# Word Error Rate calculation
+jiwer==3.0.3
+
+# Utilities
+python-dateutil==2.8.2
